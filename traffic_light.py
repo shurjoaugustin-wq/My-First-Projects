@@ -3,7 +3,8 @@
 # Created by Shurjo
 
 print("--- Welcome to Traffic Light Simulator ---")
-light = input("Enter traffic light color (Red, Yellow, Green): ").lower()
+light = input("Enter traffic light color (Red, Yellow, Green): ").lower() 
+# .lower() converts user input to lowercase so 'RED', 'Red', and 'red' all work the same
 
 if light == "red":
     print("STOP! Do not cross the road.")
